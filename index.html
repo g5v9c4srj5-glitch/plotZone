@@ -126,7 +126,7 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
   </div>
   <div>
     <h3>Bull&rsquo;s Eye</h3>
-    <p>Pick one point as the reference. PlotZone then gives the bearing and distance from it to every other point of the mission, and draws rings around it every 10 NM out to 120 NM, with radials every 30&deg;.</p>
+    <p>Pick one point as the reference. PlotZone then gives the bearing and distance from it to every other point of the mission, and draws twelve rings around it, with radials every 30&deg;. The rings follow the zoom, from a quarter of a nautical mile out to two hundred, so the rose stays readable close in and still reaches the edge of the screen when you pull back.</p>
   </div>
   <div>
     <h3>Coordinates</h3>
@@ -138,7 +138,7 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
   </div>
   <div>
     <h3>Airspace</h3>
-    <p>Load your working area from your own files, whether they hold a georeferenced chart or plain outlines. PlotZone reads KMZ, KML, OpenAir and GeoJSON, and shows several areas at once.</p>
+    <p>Load your working area from your own files, whether they hold a georeferenced chart or plain outlines. PlotZone reads KMZ, KML, OpenAir and GeoJSON, and shows several areas at once &mdash; each in its own colour and opacity, so two sectors never blur together.</p>
   </div>
   <div>
     <h3>MGRS grid</h3>
@@ -154,11 +154,11 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
   </div>
   <div>
     <h3>Geodetic datums</h3>
-    <p>Five to choose from: WGS84, NAD27 for US maps from before 1990, ED50, OSGB36 and AGD66. Coordinates are read and typed in the one you pick, so a position taken off an old chart falls where the chart says.</p>
+    <p>Five to choose from: WGS 84, NAD27 for US maps from before 1990, ED50, OSGB36 and AGD66. Coordinates are read and typed in the one you pick, so a position taken off an old chart falls where the chart says.</p>
   </div>
   <div>
     <h3>GARS grid</h3>
-    <p>The GARS grid at 30&rsquo; or 15&rsquo;, laid over the base map, with the designator of every cell: five characters for a 30&rsquo; box, six for a 15&rsquo; quadrant, read straight off the screen.</p>
+    <p>The GARS grid at 30&rsquo;, 15&rsquo; or 5&rsquo;, laid over the base map, with the designator of every cell: five characters for a 30&rsquo; box, six for a 15&rsquo; quadrant, seven for a 5&rsquo; keypad, read straight off the screen. The cell you stand in is written at the top, and that line can be tapped: type any designator and the map goes there.</p>
   </div>
   <div>
     <h3>Measure</h3>
@@ -213,8 +213,12 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
 
 <h2>Languages and accessibility</h2>
 <p>English, French, Spanish, German, Italian, Dutch, Portuguese and Chinese. Every control is named
-for VoiceOver, symbols included, and the text follows the size you set in iOS. The screen is dark by
+for VoiceOver, symbols included, and the text follows the size you set in iOS. Every colour that
+carries text was measured and raised to the contrast standard, in both themes. The screen is dark by
 default, for night work, and light on demand.</p>
+<p>VoiceOver reads a grid reference the way it is passed on the radio, with the ICAO alphabet:
+11S LU 94979 is spoken one, one, Sierra, Lima, Uniform, nine, four, nine, seven, nine. Heard as a
+number, a grid is transcribed wrong, and a wrong digit is a kilometre.</p>
 
 <h2>More</h2>
 <div class="liens">
@@ -284,7 +288,7 @@ v&ocirc;tre, sans compte et sans collecte de donn&eacute;es.</p>
   </div>
   <div>
     <h3>Bull&rsquo;s Eye</h3>
-    <p>D&eacute;signez un point comme r&eacute;f&eacute;rence. PlotZone donne alors le rel&egrave;vement et la distance qui s&eacute;parent chaque autre point de celui-l&agrave;, et trace autour de lui des anneaux tous les 10 NM jusqu&rsquo;&agrave; 120 NM, avec des radiales tous les 30&deg;.</p>
+    <p>D&eacute;signez un point comme r&eacute;f&eacute;rence. PlotZone donne alors le rel&egrave;vement et la distance qui s&eacute;parent chaque autre point de celui-l&agrave;, et trace autour de lui douze anneaux, avec des radiales tous les 30&deg;. Les anneaux suivent le zoom, d&rsquo;un quart de mille nautique &agrave; deux cents, pour que la rose reste lisible de pr&egrave;s et atteigne encore le bord de l&rsquo;&eacute;cran quand on s&rsquo;&eacute;loigne.</p>
   </div>
   <div>
     <h3>Coordonn&eacute;es</h3>
@@ -296,7 +300,7 @@ v&ocirc;tre, sans compte et sans collecte de donn&eacute;es.</p>
   </div>
   <div>
     <h3>Espaces a&eacute;riens</h3>
-    <p>Chargez votre zone de travail depuis vos propres fichiers, qu&rsquo;ils portent une carte g&eacute;or&eacute;f&eacute;renc&eacute;e ou de simples contours. PlotZone lit le KMZ, le KML, l&rsquo;OpenAir et le GeoJSON, et affiche plusieurs espaces &agrave; la fois.</p>
+    <p>Chargez votre zone de travail depuis vos propres fichiers, qu&rsquo;ils portent une carte g&eacute;or&eacute;f&eacute;renc&eacute;e ou de simples contours. PlotZone lit le KMZ, le KML, l&rsquo;OpenAir et le GeoJSON, et affiche plusieurs espaces &agrave; la fois&nbsp;: chacun dans sa couleur et son opacit&eacute;, pour que deux secteurs ne se confondent jamais.</p>
   </div>
   <div>
     <h3>Carroyage MGRS</h3>
@@ -304,7 +308,7 @@ v&ocirc;tre, sans compte et sans collecte de donn&eacute;es.</p>
   </div>
   <div>
     <h3>Votre position en temps r&eacute;el</h3>
-    <p>Votre position suivie en continu, avec sa pr&eacute;cision et son altitude. Touchez un point, ou un lieu quelconque&nbsp;: le rel&egrave;vement et la distance depuis votre position s&rsquo;affichent en haut, r&eacute;actualis&eacute;s &agrave; chaque pas, en nord vrai ou magn&eacute;tique.</p>
+    <p>Votre position suivie en continu, avec sa pr&eacute;cision et son altitude. Touchez un point, ou un lieu quelconque&nbsp;: le rel&egrave;vement et la distance depuis votre position s&rsquo;affichent en haut, r&eacute;actualis&eacute;s &agrave; chaque pas, en nord vrai, magn&eacute;tique ou du carroyage.</p>
   </div>
   <div>
     <h3>Cartes hors ligne</h3>
@@ -312,11 +316,11 @@ v&ocirc;tre, sans compte et sans collecte de donn&eacute;es.</p>
   </div>
   <div>
     <h3>Syst&egrave;mes g&eacute;od&eacute;siques</h3>
-    <p>Cinq au choix&nbsp;: WGS84, NAD27 pour les cartes am&eacute;ricaines d&rsquo;avant 1990, ED50, OSGB36 et AGD66. Toute coordonn&eacute;e se lit et se saisit dans celui que vous retenez, pour qu&rsquo;un report pris sur une vieille carte tombe o&ugrave; elle le dit.</p>
+    <p>Cinq au choix&nbsp;: WGS 84, NAD27 pour les cartes am&eacute;ricaines d&rsquo;avant 1990, ED50, OSGB36 et AGD66. Toute coordonn&eacute;e se lit et se saisit dans celui que vous retenez, pour qu&rsquo;un report pris sur une vieille carte tombe o&ugrave; elle le dit.</p>
   </div>
   <div>
     <h3>Carroyage GARS</h3>
-    <p>Le carroyage GARS en 30&rsquo; ou 15&rsquo;, superpos&eacute; au fond de carte, avec le d&eacute;signateur de chaque cellule&nbsp;: cinq caract&egrave;res pour une case de 30&rsquo;, six pour un quadrant de 15&rsquo;, lus directement &agrave; l&rsquo;&eacute;cran.</p>
+    <p>Le carroyage GARS en 30&rsquo;, 15&rsquo; ou 5&rsquo;, superpos&eacute; au fond de carte, avec le d&eacute;signateur de chaque cellule&nbsp;: cinq caract&egrave;res pour une case de 30&rsquo;, six pour un quadrant de 15&rsquo;, sept pour un pav&eacute; de 5&rsquo;, lus directement &agrave; l&rsquo;&eacute;cran. Celle o&ugrave; vous vous trouvez est &eacute;crite en haut, et cette ligne se touche&nbsp;: tapez un d&eacute;signateur et la carte s&rsquo;y rend.</p>
   </div>
   <div>
     <h3>Mesure</h3>
@@ -381,7 +385,13 @@ v&ocirc;tre, sans compte et sans collecte de donn&eacute;es.</p>
 <h2>Langues et accessibilit&eacute;</h2>
 <p>Fran&ccedil;ais, anglais, espagnol, allemand, italien, n&eacute;erlandais, portugais et chinois. Toutes les
 commandes sont nomm&eacute;es pour VoiceOver, symboles compris, et le texte suit la taille r&eacute;gl&eacute;e
-dans iOS. L&rsquo;&eacute;cran est sombre par d&eacute;faut, pour le travail de nuit, et clair &agrave; la demande.</p>
+dans iOS. Chaque couleur qui porte du texte a &eacute;t&eacute; mesur&eacute;e et port&eacute;e au seuil de
+contraste, dans les deux th&egrave;mes. L&rsquo;&eacute;cran est sombre par d&eacute;faut, pour le travail de
+nuit, et clair &agrave; la demande.</p>
+<p>VoiceOver lit une r&eacute;f&eacute;rence de grille comme on la passe &agrave; la radio, &agrave;
+l&rsquo;alphabet de l&rsquo;OACI&nbsp;: 11S LU 94979 se dit un, un, Sierra, Lima, Uniform, neuf, quatre,
+neuf, sept, neuf. Entendue comme un nombre, une grille se transcrit de travers, et un chiffre faux
+vaut un kilom&egrave;tre.</p>
 
 <h2>En savoir plus</h2>
 <div class="liens">
