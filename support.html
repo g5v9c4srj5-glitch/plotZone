@@ -12,6 +12,15 @@ h1 { font-size: 1.6em; letter-spacing: 2px; border-bottom: 2px solid #7A8450; pa
 h2 { font-size: 1.1em; letter-spacing: 1.5px; color: #7A8450; margin-top: 40px; text-transform: uppercase; }
 h3 { font-size: 1.15em; color: #D89838; letter-spacing: 1px;
   margin-top: 38px; margin-bottom: 10px; }
+/* Le quatrième rang : une question de la FAQ.
+   Elle était un paragraphe en gras, ce qui lui ôtait son rang de titre — on
+   ne pouvait pas la parcourir avec le rotor de VoiceOver — et surtout faisait
+   porter au gras DEUX rôles sur la même page : la question, et le chemin de
+   réglages cité dans la réponse. Un seul signal pour deux sens.
+   Plus petite que h3 et sans sa couleur d'accent : c'est une question, pas une
+   section. */
+h4 { font-size: 1em; color: #D4C9A8; font-weight: 600; letter-spacing: 0.3px;
+  margin-top: 26px; margin-bottom: 6px; }
 p, li { color: #B8B09A; }
 strong { color: #D4C9A8; }
 .lang { border-top: 1px solid #3A403A; margin-top: 48px; padding-top: 8px; }
@@ -30,6 +39,14 @@ a { color: #D89838; }
 .langnav a:focus-visible { outline: 2px solid #D89838; outline-offset: 2px; }
 .titre { display: flex; align-items: center; gap: 16px; }
 .titre img { width: 52px; height: 52px; border-radius: 11px; flex: none; }
+/* La marque qui rouvre la partie française. Ce n'est PAS un titre : le rang
+   des titres reste h1 pour la page et h2 pour chaque section, identique dans
+   les deux langues. Après la barre de séparation et un long défilement, le
+   lecteur francophone arrivait sur un « ASSISTANCE » olive sans rien qui dise
+   de quelle app il s'agit — alors que la page d'accueil, elle, rouvrait déjà
+   avec l'icône et le nom. */
+.marque { font-size: 1.6em; letter-spacing: 2px; color: #D4C9A8; font-weight: 600;
+  margin: 0; }
 </style>
 </head>
 <body>
@@ -60,104 +77,104 @@ shown under <strong>Settings &rsaquo; About</strong>.</p>
 
 <h3>Frequently asked questions</h3>
 
-<p><strong>Where are my missions stored?</strong><br>
-On your device only. Nothing is sent to a server. Deleting the app permanently erases your data. Export
+<h4>Where are my missions stored?</h4>
+<p>On your device only. Nothing is sent to a server. Deleting the app permanently erases your data. Export
 your missions before uninstalling.</p>
 
-<p><strong>How do I back up or transfer a mission?</strong><br>
-On the Missions screen, long-press a mission, then tap <em>Share</em>. The <em>PlotZone (.json)</em> format keeps
+<h4>How do I back up or transfer a mission?</h4>
+<p>On the Missions screen, long-press a mission, then tap <em>Share</em>. The <em>PlotZone (.json)</em> format keeps
 everything and comes back in untouched; KML and KMZ import back too. The text brief, CSV, GPX,
 GeoJSON and OpenAir are for exchanging with other tools, or for reading on paper.</p>
 
-<p><strong>What do the shapes on a point mean?</strong><br>
-Open a point and you can choose its symbol. A circle marks a control measure, a checkpoint, a landing zone
+<h4>What do the shapes on a point mean?</h4>
+<p>Open a point and you can choose its symbol. A circle marks a control measure, a checkpoint, a landing zone
 or an initial point, and it keeps the colour you picked. The four other shapes carry an affiliation, friend,
 hostile, neutral or unknown, and each one takes the colour the standard gives it. You can also give the point a
 code of up to three characters, the way a standard overlay writes LZ or TRP, and say whether it is already there
 or only planned. A planned point is drawn with a dashed outline.</p>
 
-<p><strong>Does the symbology survive an export?</strong><br>
-In <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON and CSV, yes, shape, code and status all travel. GPX and OpenAir cannot carry it: GPX has no field for a shape and OpenAir only describes volumes, so a brief sent
+<h4>Does the symbology survive an export?</h4>
+<p>In <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON and CSV, yes, shape, code and status all travel. GPX and OpenAir cannot carry it: GPX has no field for a shape and OpenAir only describes volumes, so a brief sent
 through either comes back as plain present circles. Use PlotZone, KML or KMZ when the symbology matters.</p>
 
-<p><strong>Which airspace files can I load?</strong><br>
-KMZ and KML (georeferenced images or outlines), OpenAir (.txt) and GeoJSON. Coordinates must be WGS 84 in
+<h4>Which airspace files can I load?</h4>
+<p>KMZ and KML (georeferenced images or outlines), OpenAir (.txt) and GeoJSON. Coordinates must be WGS 84 in
 decimal degrees.</p>
 
-<p><strong>Can I use my own map, with no connection?</strong><br>
-Yes, in MBTiles format. On the map, open the base-map button and choose <em>Import an offline
+<h4>Can I use my own map, with no connection?</h4>
+<p>Yes, in MBTiles format. On the map, open the base-map button and choose <em>Import an offline
 map</em>, then pick your file. Its tiles are copied to the device and drawn over Apple&rsquo;s map, which stays
 visible around their coverage. The map joins the list of base maps, and a long press on its name
 deletes it along with its tiles.</p>
 
-<p><strong>My map is not in WGS 84. Can I still read it?</strong><br>
-Choose its datum under <strong>Settings &rsaquo; Geodetic datum</strong>: NAD27 for US maps from before 1990, ED50,
+<h4>My map is not in WGS 84. Can I still read it?</h4>
+<p>Choose its datum under <strong>Settings &rsaquo; Geodetic datum</strong>: NAD27 for US maps from before 1990, ED50,
 OSGB36 or AGD66. Coordinates are then shown, and typed, in that system.</p>
 
-<p><strong>How do I make the map follow me, and how do I stop it?</strong><br>
-Tap the position button on the right of the map. It offers three states: <em>None</em>;
+<h4>How do I make the map follow me, and how do I stop it?</h4>
+<p>Tap the position button on the right of the map. It offers three states: <em>None</em>;
 <em>Position</em>, which places you on the map with your accuracy and altitude; and
 <em>Follow</em>, which also recenters the map as you move.</p>
 
-<p><strong>Someone sent me a file. How do I open it?</strong><br>
-Tap it in Mail, Messages or Files and choose PlotZone. A mission, an airspace file or an offline map
+<h4>Someone sent me a file. How do I open it?</h4>
+<p>Tap it in Mail, Messages or Files and choose PlotZone. A mission, an airspace file or an offline map
 goes to the right screen on its own. A KML can be either a mission or an airspace, so the app asks
 which one it is.</p>
 
-<p><strong>How do I plot a point from a bearing and a distance?</strong><br>
-On the Missions screen, tap <em>Add a waypoint</em>, then <em>From a waypoint</em>. Choose the origin among the
+<h4>How do I plot a point from a bearing and a distance?</h4>
+<p>On the Missions screen, tap <em>Add a waypoint</em>, then <em>From a waypoint</em>. Choose the origin among the
 points of the mission, give the bearing and the distance in meters, feet or nautical miles. The
 bearing is true, unless you have set a declination, in which case you can type it magnetic.</p>
 
-<p><strong>Can I set the declination myself?</strong><br>
-Yes. Under <strong>Settings &rsaquo; Declination</strong>, choose <em>Set by hand</em> and type it in
+<h4>Can I set the declination myself?</h4>
+<p>Yes. Under <strong>Settings &rsaquo; Declination</strong>, choose <em>Set by hand</em> and type it in
 degrees: 2 for 2&deg; east, -5 for 5&deg; west. The app finds it on its own by default. Type yours when you want to stay in control, or near
 metal, which deflects any compass. Yours then replaces the device's, everywhere a bearing is
 shown.</p>
 
-<p><strong>How do I measure between two points?</strong><br>
-Tap the <strong>&#10530;</strong> button on the left of the map, then two spots: on the map, or on points
+<h4>How do I measure between two points?</h4>
+<p>Tap the <strong>&#10530;</strong> button on the left of the map, then two spots: on the map, or on points
 you have plotted. The bearing and the distance between them appear at the top of the screen, above
 the map, in nautical miles and kilometers. A third tap starts a new measurement from there. Measuring and the course to a target
 exclude each other, so only one bearing is ever on screen.</p>
 
-<p><strong>How do I set the BULLSEYE reference?</strong><br>
-At the top left of the map, tap the <strong>&#8853; BULLSEYE</strong> button and pick one of the mission&rsquo;s
+<h4>How do I set the BULLSEYE reference?</h4>
+<p>At the top left of the map, tap the <strong>&#8853; BULLSEYE</strong> button and pick one of the mission&rsquo;s
 points. PlotZone then gives the bearing and distance from it to every other point, and draws twelve rings
 around it with radials every 30&deg;. The rings follow the zoom, from a quarter of a mile to two
 hundred, so the rose stays readable close in and still reaches the edge of the screen when you pull
 back. The same button clears it.</p>
 
-<p><strong>How far is that spot, and in what direction?</strong><br>
-Tap it. The bearing and the distance from your position appear at the top of the screen, updated at
+<h4>How far is that spot, and in what direction?</h4>
+<p>Tap it. The bearing and the distance from your position appear at the top of the screen, updated at
 every step, and
 a dashed line runs to it. If the spot is a point of the mission, its name appears with them. Tap somewhere
 else and the target changes at once: only the last spot tapped counts.</p>
 
-<p><strong>Why does the grid disappear when I zoom out?</strong><br>
-The MGRS and GARS grids are drawn only while their lines can still be read. Zoomed out, a 1 km grid
+<h4>Why does the grid disappear when I zoom out?</h4>
+<p>The MGRS and GARS grids are drawn only while their lines can still be read. Zoomed out, a 1 km grid
 would be thousands of lines over the map, so PlotZone withdraws it and brings it back as you zoom in.
 The spacing is chosen under <strong>Settings &rsaquo; MGRS grid</strong> and
 <strong>Settings &rsaquo; GARS grid</strong>.</p>
 
-<p><strong>Why is a bearing different from my compass?</strong><br>
-A map bearing is measured from true north, a compass from magnetic north, and the two differ by the
+<h4>Why is a bearing different from my compass?</h4>
+<p>A map bearing is measured from true north, a compass from magnetic north, and the two differ by the
 local declination. Under <strong>Settings &rsaquo; Reference north</strong>, choose <em>True north</em>
 to read like a map, or <em>Magnetic north</em> to read like a compass. PlotZone works the declination
 out from the device, or uses the one you set by hand.</p>
 
-<p><strong>What is the letter after a bearing?</strong><br>
-The reference it is measured from. A bearing with no letter is true, as on a map. An <strong>M</strong>
+<h4>What is the letter after a bearing?</h4>
+<p>The reference it is measured from. A bearing with no letter is true, as on a map. An <strong>M</strong>
 marks it magnetic. A <strong>T</strong> appears when you asked for magnetic but no declination is
 known: PlotZone then gives you a true bearing and says so, rather than let you read a magnetic one
 that is not. Both letters are the ICAO ones, the same in every language of the application.</p>
 
-<p><strong>Why is the opacity setting missing on my iPhone?</strong><br>
-Apple Maps does not apply transparency to overlays, so the setting is only offered where it works. Hold the
+<h4>Why is the opacity setting missing on my iPhone?</h4>
+<p>Apple Maps does not apply transparency to overlays, so the setting is only offered where it works. Hold the
 <strong>▲ Airspace</strong> button, at the top right of the map, to lift the overlays and see the map underneath.</p>
 
-<p><strong>Why can&rsquo;t GPS find my position?</strong><br>
-Check that location access is allowed in <em>Settings &rsaquo; PlotZone</em>. Indoors, a fix may be slow or
+<h4>Why can&rsquo;t GPS find my position?</h4>
+<p>Check that location access is allowed in <em>Settings &rsaquo; PlotZone</em>. Indoors, a fix may be slow or
 unavailable.</p>
 
 <h3>Limits of use</h3>
@@ -169,6 +186,10 @@ against an official source before any critical use. PlotZone is not a certified 
 <div class="lang"></div>
 
 <div lang="fr">
+<div class="titre"><img src="icone.png" alt="">
+  <p class="marque">PLOTZONE</p>
+</div>
+
 <h2 id="fr">Assistance</h2>
 
 <p>PlotZone est un outil de terrain&nbsp;: report de points, relèvements et distances en BULLSEYE,
@@ -184,114 +205,114 @@ l&rsquo;application, indiquée dans <strong>Réglages &rsaquo; À propos</strong
 
 <h3>Questions fréquentes</h3>
 
-<p><strong>Où sont enregistrées mes missions&nbsp;?</strong><br>
-Uniquement sur votre appareil. Rien n&rsquo;est envoyé sur un serveur. Supprimer l&rsquo;application efface
+<h4>Où sont enregistrées mes missions&nbsp;?</h4>
+<p>Uniquement sur votre appareil. Rien n&rsquo;est envoyé sur un serveur. Supprimer l&rsquo;application efface
 définitivement vos données&nbsp;: exportez vos missions avant toute désinstallation.</p>
 
-<p><strong>Comment sauvegarder ou transférer une mission&nbsp;?</strong><br>
-Depuis l&rsquo;écran Missions, faites un appui long sur une mission, puis touchez <em>Partager</em>. Le format
+<h4>Comment sauvegarder ou transférer une mission&nbsp;?</h4>
+<p>Depuis l&rsquo;écran Missions, faites un appui long sur une mission, puis touchez <em>Partager</em>. Le format
 <em>PlotZone (.json)</em> conserve tout et se réimporte intact&nbsp;; le KML et le KMZ se réimportent
 aussi. La fiche texte, le CSV, le GPX, le GeoJSON et l&rsquo;OpenAir servent aux échanges avec
 d&rsquo;autres outils, ou à la lecture sur papier.</p>
 
-<p><strong>Que veulent dire les formes d&rsquo;un point&nbsp;?</strong><br>
-Ouvrez un point et vous pouvez choisir son symbole. Un cercle marque une mesure de contrôle, un point de
+<h4>Que veulent dire les formes d&rsquo;un point&nbsp;?</h4>
+<p>Ouvrez un point et vous pouvez choisir son symbole. Un cercle marque une mesure de contrôle, un point de
 contrôle, une zone d&rsquo;atterrissage ou un point initial, et il garde la couleur que vous avez choisie. Les
 quatre autres formes portent une affiliation, ami, hostile, neutre ou inconnu, et chacune prend la couleur que
 le standard lui donne. Vous pouvez aussi donner au point un sigle de trois signes au plus, comme un calque
 normalisé écrit LZ ou TRP, et dire s&rsquo;il est déjà là ou seulement prévu. Un point prévu se dessine en
 pointillés.</p>
 
-<p><strong>La symbologie survit-elle à un export&nbsp;?</strong><br>
-Dans <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON et CSV, oui&nbsp;: la forme, le sigle et le statut voyagent
+<h4>La symbologie survit-elle à un export&nbsp;?</h4>
+<p>Dans <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON et CSV, oui&nbsp;: la forme, le sigle et le statut voyagent
 tous les trois. Le GPX et l&rsquo;OpenAir ne savent pas la porter&nbsp;: le GPX n&rsquo;a aucun
 champ pour une forme et l&rsquo;OpenAir ne décrit que des volumes, donc une fiche passée par l&rsquo;un des deux
 revient en cercles présents. Employez PlotZone, KML ou KMZ quand la symbologie compte.</p>
 
-<p><strong>Quels fichiers d&rsquo;espace aérien puis-je charger&nbsp;?</strong><br>
-KMZ et KML (images géoréférencées ou contours), OpenAir (.txt) et GeoJSON. Les coordonnées doivent être
+<h4>Quels fichiers d&rsquo;espace aérien puis-je charger&nbsp;?</h4>
+<p>KMZ et KML (images géoréférencées ou contours), OpenAir (.txt) et GeoJSON. Les coordonnées doivent être
 en WGS 84, en degrés décimaux.</p>
 
-<p><strong>Puis-je utiliser ma propre carte, sans connexion&nbsp;?</strong><br>
-Oui, au format MBTiles. Sur la carte, ouvrez le bouton de fond de carte et choisissez <em>Importer
+<h4>Puis-je utiliser ma propre carte, sans connexion&nbsp;?</h4>
+<p>Oui, au format MBTiles. Sur la carte, ouvrez le bouton de fond de carte et choisissez <em>Importer
 une carte hors ligne</em>, puis désignez votre fichier. Ses tuiles sont copiées sur l&rsquo;appareil et
 dessinées par-dessus celle d&rsquo;Apple, qui reste visible autour de leur emprise. La carte rejoint la
 liste des fonds, et un appui long sur son nom la supprime avec ses tuiles.</p>
 
-<p><strong>Ma carte n&rsquo;est pas en WGS 84. Puis-je quand même la lire&nbsp;?</strong><br>
-Choisissez son système géodésique dans <strong>Réglages &rsaquo; Système géodésique</strong>&nbsp;: NAD27 pour
+<h4>Ma carte n&rsquo;est pas en WGS 84. Puis-je quand même la lire&nbsp;?</h4>
+<p>Choisissez son système géodésique dans <strong>Réglages &rsaquo; Système géodésique</strong>&nbsp;: NAD27 pour
 les cartes américaines d&rsquo;avant 1990, ED50, OSGB36 ou AGD66. Les coordonnées sont alors affichées, et
 saisies, dans ce système.</p>
 
-<p><strong>Comment faire suivre la carte, et comment l&rsquo;arrêter&nbsp;?</strong><br>
-Touchez le bouton de position, à droite de la carte. Il propose trois états&nbsp;:
+<h4>Comment faire suivre la carte, et comment l&rsquo;arrêter&nbsp;?</h4>
+<p>Touchez le bouton de position, à droite de la carte. Il propose trois états&nbsp;:
 <em>Aucune</em>&nbsp;; <em>Position</em>, qui vous situe sur la carte avec votre précision et votre
 altitude&nbsp;; et <em>Suivi</em>, qui recentre en plus la carte à mesure que vous avancez.</p>
 
-<p><strong>On m&rsquo;a envoyé un fichier. Comment l&rsquo;ouvrir&nbsp;?</strong><br>
-Touchez-le dans Mail, Messages ou Fichiers et choisissez PlotZone. Une mission, un espace aérien ou
+<h4>On m&rsquo;a envoyé un fichier. Comment l&rsquo;ouvrir&nbsp;?</h4>
+<p>Touchez-le dans Mail, Messages ou Fichiers et choisissez PlotZone. Une mission, un espace aérien ou
 une carte hors ligne vont d&rsquo;eux-mêmes au bon écran. Un KML peut être une mission comme un espace
 aérien&nbsp;: l&rsquo;app demande lequel.</p>
 
-<p><strong>Comment poser un point depuis un relèvement et une distance&nbsp;?</strong><br>
-Sur l&rsquo;écran Missions, touchez <em>Ajouter un point</em>, puis <em>Depuis un point</em>. Choisissez
+<h4>Comment poser un point depuis un relèvement et une distance&nbsp;?</h4>
+<p>Sur l&rsquo;écran Missions, touchez <em>Ajouter un point</em>, puis <em>Depuis un point</em>. Choisissez
 l&rsquo;origine parmi les points de la mission, donnez le relèvement et la distance en mètres, pieds ou
 milles nautiques. Le relèvement est vrai, sauf si vous avez imposé une déclinaison, auquel cas vous
 pouvez le saisir en magnétique.</p>
 
-<p><strong>Puis-je saisir moi-même la déclinaison&nbsp;?</strong><br>
-Oui. Dans <strong>Réglages &rsaquo; Déclinaison</strong>, choisissez <em>Imposée</em> et saisissez-la en
+<h4>Puis-je saisir moi-même la déclinaison&nbsp;?</h4>
+<p>Oui. Dans <strong>Réglages &rsaquo; Déclinaison</strong>, choisissez <em>Imposée</em> et saisissez-la en
 degrés : 2 pour 2&deg; est, -5 pour 5&deg; ouest. L&rsquo;app la trouve seule par défaut. Saisissez la vôtre pour rester maître de la valeur, ou près
 d&rsquo;une masse métallique, qui dévie n&rsquo;importe quelle boussole. La vôtre remplace alors celle
 de l&rsquo;appareil, partout où un relèvement s&rsquo;affiche.</p>
 
-<p><strong>Comment mesurer entre deux points&nbsp;?</strong><br>
-Touchez le bouton <strong>&#10530;</strong>, à gauche de la carte, puis deux endroits : sur le fond, ou
+<h4>Comment mesurer entre deux points&nbsp;?</h4>
+<p>Touchez le bouton <strong>&#10530;</strong>, à gauche de la carte, puis deux endroits : sur le fond, ou
 sur des points que vous avez posés. Le relèvement et la distance qui les sépare s&rsquo;affichent en haut de
 l&rsquo;écran, au-dessus de la carte, en milles nautiques et en kilomètres. Un troisième appui repart de là pour une nouvelle mesure. La mesure
 et le cheminement s’excluent, pour qu’un seul relèvement s’affiche à la fois.</p>
 
-<p><strong>Comment désigner la référence du BULLSEYE&nbsp;?</strong><br>
-En haut à gauche de la carte, touchez le bouton <strong>&#8853; BULLSEYE</strong> et choisissez un des points de la
+<h4>Comment désigner la référence du BULLSEYE&nbsp;?</h4>
+<p>En haut à gauche de la carte, touchez le bouton <strong>&#8853; BULLSEYE</strong> et choisissez un des points de la
 mission. PlotZone donne alors le relèvement et la distance depuis lui vers chaque autre point, et trace
 autour de lui douze anneaux, avec des radiales tous les 30&deg;. Les anneaux suivent le zoom, d&rsquo;un
 quart de mille nautique à deux cents, pour que la rose reste lisible de près et atteigne encore le
 bord de l&rsquo;écran quand on s&rsquo;éloigne. Le même bouton la retire.</p>
 
-<p><strong>À quelle distance est cet endroit, et dans quel axe&nbsp;?</strong><br>
-Touchez-le. Le relèvement et la distance depuis votre position s&rsquo;affichent en haut de
+<h4>À quelle distance est cet endroit, et dans quel axe&nbsp;?</h4>
+<p>Touchez-le. Le relèvement et la distance depuis votre position s&rsquo;affichent en haut de
 l&rsquo;écran, réactualisés à chaque pas, et un trait pointillé vous y relie. Si c&rsquo;est un point de la mission, son nom
 s&rsquo;affiche avec eux. Touchez ailleurs et la cible change aussitôt : seul le dernier endroit
 touché compte.</p>
 
-<p><strong>Pourquoi le carroyage disparaît-il quand je dézoome&nbsp;?</strong><br>
-Les carroyages MGRS et GARS ne sont tracés que tant que leurs traits restent lisibles. Dézoomé, un
+<h4>Pourquoi le carroyage disparaît-il quand je dézoome&nbsp;?</h4>
+<p>Les carroyages MGRS et GARS ne sont tracés que tant que leurs traits restent lisibles. Dézoomé, un
 carroyage au kilomètre représenterait des milliers de traits par-dessus la carte&nbsp;: PlotZone le
 retire, et le ramène dès que vous zoomez. Le pas se choisit dans <strong>Réglages &rsaquo; Carroyage
 MGRS</strong> et <strong>Réglages &rsaquo; Carroyage GARS</strong>.</p>
 
-<p><strong>Pourquoi un relèvement diffère-t-il de ma boussole&nbsp;?</strong><br>
-Un relèvement de carte se compte depuis le nord vrai, une boussole depuis le nord magnétique, et les
+<h4>Pourquoi un relèvement diffère-t-il de ma boussole&nbsp;?</h4>
+<p>Un relèvement de carte se compte depuis le nord vrai, une boussole depuis le nord magnétique, et les
 deux diffèrent de la déclinaison locale. Dans <strong>Réglages &rsaquo; Nord de référence</strong>,
 choisissez <em>Nord vrai</em> pour lire comme sur une carte, ou <em>Nord magnétique</em> pour lire
 comme à la boussole. PlotZone déduit la déclinaison de l&rsquo;appareil, ou retient celle que vous
 imposez.</p>
 
-<p><strong>Que signifie la lettre qui suit un relèvement&nbsp;?</strong><br>
-La référence depuis laquelle il est compté. Un relèvement sans lettre est vrai, comme sur une
+<h4>Que signifie la lettre qui suit un relèvement&nbsp;?</h4>
+<p>La référence depuis laquelle il est compté. Un relèvement sans lettre est vrai, comme sur une
 carte. Le <strong>M</strong> le dit magnétique. Le <strong>T</strong> apparaît quand vous avez
 demandé le magnétique sans qu&rsquo;aucune déclinaison soit connue&nbsp;: PlotZone vous rend alors
 un relèvement vrai et le dit, plutôt que de vous laisser lire un magnétique qui n&rsquo;en est pas.
 Les deux lettres sont celles de l&rsquo;OACI, les mêmes dans toutes les langues de
 l&rsquo;application.</p>
 
-<p><strong>Pourquoi le réglage d&rsquo;opacité n&rsquo;apparaît-il pas sur mon iPhone&nbsp;?</strong><br>
-Apple Maps n&rsquo;applique pas la transparence aux calques&nbsp;; le réglage n&rsquo;est donc proposé que là où il
+<h4>Pourquoi le réglage d&rsquo;opacité n&rsquo;apparaît-il pas sur mon iPhone&nbsp;?</h4>
+<p>Apple Maps n&rsquo;applique pas la transparence aux calques&nbsp;; le réglage n&rsquo;est donc proposé que là où il
 fonctionne. Maintenez le bouton <strong>▲ Espace aérien</strong>, en haut à droite de la carte, pour escamoter les calques et voir la carte
 dessous.</p>
 
-<p><strong>Pourquoi le GPS ne trouve-t-il pas ma position&nbsp;?</strong><br>
-Vérifiez que la localisation est autorisée dans <em>Réglages &rsaquo; PlotZone</em>. En intérieur, la position peut
+<h4>Pourquoi le GPS ne trouve-t-il pas ma position&nbsp;?</h4>
+<p>Vérifiez que la localisation est autorisée dans <em>Réglages &rsaquo; PlotZone</em>. En intérieur, la position peut
 être longue à venir ou indisponible.</p>
 
 <h3>Limites d&rsquo;usage</h3>

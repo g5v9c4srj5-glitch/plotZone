@@ -29,6 +29,14 @@
 .langnav a:focus-visible { outline: 2px solid #D89838; outline-offset: 2px; }
 .titre { display: flex; align-items: center; gap: 16px; }
 .titre img { width: 52px; height: 52px; border-radius: 11px; flex: none; }
+/* La marque qui rouvre la partie française. Ce n'est PAS un titre : le rang
+   des titres reste h1 pour la page et h2 pour chaque section, identique dans
+   les deux langues. Après la barre de séparation et un long défilement, le
+   lecteur francophone arrivait sur un « ASSISTANCE » olive sans rien qui dise
+   de quelle app il s'agit — alors que la page d'accueil, elle, rouvrait déjà
+   avec l'icône et le nom. */
+.marque { font-size: 1.6em; letter-spacing: 2px; color: #D4C9A8; font-weight: 600;
+  margin: 0; }
 </style>
 </head>
 <body>
@@ -85,6 +93,10 @@ instrument, and carries no warranty beyond the one Apple grants on its store.</p
 <div class="lang"></div>
 
 <div lang="fr">
+<div class="titre"><img src="icone.png" alt="">
+  <p class="marque">PLOTZONE</p>
+</div>
+
 <h2 id="fr">Mentions légales</h2>
 
 <h3>Éditeur</h3>
