@@ -37,7 +37,7 @@ a { color: #D89838; }
 <div class="titre"><img src="icone.png" alt="">
   <h1>PLOTZONE SUPPORT</h1>
 </div>
-<p class="updated">Dernière mise à jour / Last updated : 2026-11-01</p>
+<p class="updated">Dernière mise à jour / Last updated : 2026-11-07</p>
 
 <div class="langnav">
   <span>Read in</span>
@@ -47,7 +47,7 @@ a { color: #D89838; }
 
 <h2 id="en">Support</h2>
 
-<p>PlotZone is a field plotting tool: plotting points, Bull&rsquo;s Eye bearing and distance,
+<p>PlotZone is a field plotting tool: plotting points, Bullseye bearing and distance,
 coordinate conversion, zone drawing, the MGRS and GARS grids, your position tracked live, and your
 own airspace files and offline maps. Everything works without a connection, apart from Apple&rsquo;s
 map imagery, and with no account.</p>
@@ -68,6 +68,18 @@ your missions before uninstalling.</p>
 On the Missions screen, long-press a mission then <em>Share</em>. The <em>PlotZone (.json)</em> format keeps
 everything and comes back in untouched; KML and KMZ import back too. The text brief, CSV, GPX,
 GeoJSON and OpenAir are for exchanging with other tools, or for reading on paper.</p>
+
+<p><strong>What do the shapes on a point mean?</strong><br>
+Open a point and choose its <em>Symbol</em>. Set it to <em>control measure</em> for a checkpoint, an LZ or an
+IP, and the circle keeps the colour you picked. Set it to <em>friend</em>, <em>hostile</em>, <em>neutral</em> or
+<em>unknown</em>, and the frame takes the colour the standard gives it. Add a <em>Code</em> of up to three
+characters, the way a standard overlay writes LZ or TRP, and set the point to <em>present</em> or
+<em>planned</em>. A planned point is drawn with a dashed outline.</p>
+
+<p><strong>Does the symbology survive an export?</strong><br>
+In <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON and CSV, yes, shape, code and status all travel. <strong>GPX and
+OpenAir cannot carry it</strong>: GPX has no field for a shape and OpenAir only describes volumes, so a brief sent
+through either comes back as plain present circles. Use PlotZone, KML or KMZ when the symbology matters.</p>
 
 <p><strong>Which airspace files can I load?</strong><br>
 KMZ and KML (georeferenced images or outlines), OpenAir (.txt) and GeoJSON. Coordinates must be WGS 84 in
@@ -110,8 +122,8 @@ you have plotted. The bearing and the distance between them appear at the top of
 the map, in nautical miles and kilometers. A third tap starts a new measurement from there. Measuring and the course to a target
 exclude each other, so only one bearing is ever on screen.</p>
 
-<p><strong>How do I set the Bull&rsquo;s Eye reference?</strong><br>
-At the top left of the map, tap the <strong>&#8853; BULL&rsquo;S EYE</strong> button and pick one of the mission&rsquo;s
+<p><strong>How do I set the Bullseye reference?</strong><br>
+At the top left of the map, tap the <strong>&#8853; BULLSEYE</strong> button and pick one of the mission&rsquo;s
 points. PlotZone then gives the bearing and distance from it to every other point, and draws twelve rings
 around it with radials every 30&deg;. The rings follow the zoom, from a quarter of a mile to two
 hundred, so the rose stays readable close in and still reaches the edge of the screen when you pull
@@ -160,7 +172,7 @@ against an official source before any critical use. PlotZone is not a certified 
 <div lang="fr">
 <h2 id="fr">Assistance</h2>
 
-<p>PlotZone est un outil de terrain&nbsp;: report de points, relèvements et distances en Bull&rsquo;s Eye,
+<p>PlotZone est un outil de terrain&nbsp;: report de points, relèvements et distances en Bullseye,
 conversion de coordonnées, tracé de zones, carroyages MGRS et GARS, position suivie en temps réel,
 espaces aériens et cartes hors ligne. Tout fonctionne sans connexion, hormis l&rsquo;imagerie d&rsquo;Apple,
 et sans compte.</p>
@@ -182,6 +194,19 @@ Depuis l&rsquo;écran Missions, appui long sur une mission puis <em>Partager</em
 <em>PlotZone (.json)</em> conserve tout et se réimporte intact&nbsp;; le KML et le KMZ se réimportent
 aussi. La fiche texte, le CSV, le GPX, le GeoJSON et l&rsquo;OpenAir servent aux échanges avec
 d&rsquo;autres outils, ou à la lecture sur papier.</p>
+
+<p><strong>Que veulent dire les formes d&rsquo;un point&nbsp;?</strong><br>
+Ouvrez un point et choisissez son <em>Symbole</em>. Réglez-le sur <em>mesure de contrôle</em> pour un point
+de contrôle, une LZ ou un IP, et le cercle garde la couleur que vous avez choisie. Réglez-le sur <em>ami</em>,
+<em>hostile</em>, <em>neutre</em> ou <em>inconnu</em>, et le cadre prend la couleur que le standard lui donne.
+Ajoutez un <em>Sigle</em> de trois signes au plus, comme un calque normalisé écrit LZ ou TRP, et réglez le point
+sur <em>présent</em> ou <em>planifié</em>. Un point planifié se dessine en pointillés.</p>
+
+<p><strong>La symbologie survit-elle à un export&nbsp;?</strong><br>
+Dans <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON et CSV, oui&nbsp;: la forme, le sigle et le statut voyagent
+tous les trois. <strong>Le GPX et l&rsquo;OpenAir ne savent pas la porter</strong>&nbsp;: le GPX n&rsquo;a aucun
+champ pour une forme et l&rsquo;OpenAir ne décrit que des volumes, donc une fiche passée par l&rsquo;un des deux
+revient en cercles présents. Employez PlotZone, KML ou KMZ quand la symbologie compte.</p>
 
 <p><strong>Quels fichiers d&rsquo;espace aérien puis-je charger&nbsp;?</strong><br>
 KMZ et KML (images géoréférencées ou contours), OpenAir (.txt) et GeoJSON. Les coordonnées doivent être
@@ -226,8 +251,8 @@ sur des points que vous avez posés. Le relèvement et la distance qui les sépa
 l&rsquo;écran, au-dessus de la carte, en milles nautiques et en kilomètres. Un troisième appui repart de là pour une nouvelle mesure. La mesure
 et le cheminement s’excluent, pour qu’un seul relèvement s’affiche à la fois.</p>
 
-<p><strong>Comment désigner la référence du Bull&rsquo;s Eye&nbsp;?</strong><br>
-En haut à gauche de la carte, touchez le bouton <strong>&#8853; BULL&rsquo;S EYE</strong> et choisissez un des points de la
+<p><strong>Comment désigner la référence du Bullseye&nbsp;?</strong><br>
+En haut à gauche de la carte, touchez le bouton <strong>&#8853; BULLSEYE</strong> et choisissez un des points de la
 mission. PlotZone donne alors le relèvement et la distance depuis lui vers chaque autre point, et trace
 autour de lui douze anneaux, avec des radiales tous les 30&deg;. Les anneaux suivent le zoom, d&rsquo;un
 quart de mille nautique à deux cents, pour que la rose reste lisible de près et atteigne encore le
