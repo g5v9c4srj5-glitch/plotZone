@@ -90,13 +90,12 @@ GeoJSON and OpenAir are for exchanging with other tools, or for reading on paper
 <p>Open a point and you can choose its symbol. A circle marks a control measure, a checkpoint, a landing zone
 or an initial point, and it keeps the colour you picked. The four other shapes carry an affiliation, friend,
 hostile, neutral or unknown, and each one takes the colour the standard gives it. You can also give the point a
-code of up to three characters, the way a standard overlay writes LZ or TRP, and say whether it is already there
-or only planned. A planned point is drawn with a dashed outline.</p>
+code of up to three characters, the way a standard overlay writes LZ or TRP, and say whether it is present or only planned. A planned point is drawn with a dashed outline.</p>
 
 <h4>Does the symbology survive an export?</h4>
 <p>In <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON, CSV and the text brief, yes: shape, code and status all
 travel. Only GPX and OpenAir cannot carry them. GPX has no field for a shape, and OpenAir only describes
-volumes, so a mission sent through either comes back as plain circles, all marked as already there. Use
+volumes, so a mission sent through either comes back as plain circles, all marked present. Use
 PlotZone, KML or KMZ when the symbology matters.</p>
 
 <h4>Which airspace files can I load?</h4>
@@ -222,14 +221,13 @@ d&rsquo;autres outils, ou à la lecture sur papier.</p>
 contrôle, une zone d&rsquo;atterrissage ou un point initial, et il garde la couleur que vous avez choisie. Les
 quatre autres formes portent une affiliation, ami, hostile, neutre ou inconnu, et chacune prend la couleur que
 le standard lui donne. Vous pouvez aussi donner au point un sigle de trois signes au plus, comme un calque
-normalisé écrit LZ ou TRP, et dire s&rsquo;il est déjà là ou seulement prévu. Un point prévu se dessine en
-pointillés.</p>
+normalisé écrit LZ ou TRP, et dire s&rsquo;il est présent ou seulement planifié. Un point planifié se dessine en pointillés.</p>
 
 <h4>La symbologie survit-elle à un export&nbsp;?</h4>
 <p>Dans <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON, CSV et la fiche texte, oui&nbsp;: la forme, le sigle et le
 statut voyagent tous les trois. Seuls le GPX et l&rsquo;OpenAir ne savent pas les porter. Le GPX n&rsquo;a aucun
 champ pour une forme, et l&rsquo;OpenAir ne décrit que des volumes&nbsp;: une mission passée par l&rsquo;un des
-deux revient en cercles, tous donnés pour déjà là. Employez PlotZone, KML ou KMZ quand la symbologie compte.</p>
+deux revient en cercles, tous donnés pour présents. Employez PlotZone, KML ou KMZ quand la symbologie compte.</p>
 
 <h4>Quels fichiers d&rsquo;espace aérien puis-je charger&nbsp;?</h4>
 <p>KMZ et KML (images géoréférencées ou contours), OpenAir (.txt) et GeoJSON. Les coordonnées doivent être
