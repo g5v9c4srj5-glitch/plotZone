@@ -94,8 +94,10 @@ code of up to three characters, the way a standard overlay writes LZ or TRP, and
 or only planned. A planned point is drawn with a dashed outline.</p>
 
 <h4>Does the symbology survive an export?</h4>
-<p>In <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON and CSV, yes, shape, code and status all travel. GPX and OpenAir cannot carry it: GPX has no field for a shape and OpenAir only describes volumes, so a brief sent
-through either comes back as plain present circles. Use PlotZone, KML or KMZ when the symbology matters.</p>
+<p>In <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON, CSV and the text brief, yes: shape, code and status all
+travel. Only GPX and OpenAir cannot carry them. GPX has no field for a shape, and OpenAir only describes
+volumes, so a mission sent through either comes back as plain circles, all marked as already there. Use
+PlotZone, KML or KMZ when the symbology matters.</p>
 
 <h4>Which airspace files can I load?</h4>
 <p>KMZ and KML (georeferenced images or outlines), OpenAir (.txt) and GeoJSON. Coordinates must be WGS 84 in
@@ -224,10 +226,10 @@ normalisé écrit LZ ou TRP, et dire s&rsquo;il est déjà là ou seulement pré
 pointillés.</p>
 
 <h4>La symbologie survit-elle à un export&nbsp;?</h4>
-<p>Dans <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON et CSV, oui&nbsp;: la forme, le sigle et le statut voyagent
-tous les trois. Le GPX et l&rsquo;OpenAir ne savent pas la porter&nbsp;: le GPX n&rsquo;a aucun
-champ pour une forme et l&rsquo;OpenAir ne décrit que des volumes, donc une fiche passée par l&rsquo;un des deux
-revient en cercles présents. Employez PlotZone, KML ou KMZ quand la symbologie compte.</p>
+<p>Dans <em>PlotZone (.json)</em>, KML, KMZ, GeoJSON, CSV et la fiche texte, oui&nbsp;: la forme, le sigle et le
+statut voyagent tous les trois. Seuls le GPX et l&rsquo;OpenAir ne savent pas les porter. Le GPX n&rsquo;a aucun
+champ pour une forme, et l&rsquo;OpenAir ne décrit que des volumes&nbsp;: une mission passée par l&rsquo;un des
+deux revient en cercles, tous donnés pour déjà là. Employez PlotZone, KML ou KMZ quand la symbologie compte.</p>
 
 <h4>Quels fichiers d&rsquo;espace aérien puis-je charger&nbsp;?</h4>
 <p>KMZ et KML (images géoréférencées ou contours), OpenAir (.txt) et GeoJSON. Les coordonnées doivent être
