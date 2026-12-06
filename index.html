@@ -5,7 +5,7 @@
 <link rel="icon" href="icone.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PlotZone, MGRS and UTM plotter</title>
-<meta name="description" content="Plot points, read MGRS and UTM, work out BULLSEYE bearings, draw zones and load your own airspace files. Works with no connection. Nothing is collected, and nothing leaves your device.">
+<meta name="description" content="Plot points, read MGRS and UTM, work out BULLSEYE bearings, draw zones and load your own airspace files. Works with no connection. Nothing is collected, and nothing you plot leaves your device.">
 <style>
 * { box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
@@ -177,7 +177,7 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
   </div>
   <div>
     <h3>Offline maps</h3>
-    <p>Import your own map in MBTiles format: its tiles are copied to the device and drawn over Apple&rsquo;s map, which stays visible around them. Your sector reads with no connection at all.</p>
+    <p>Import your own map in MBTiles format: its tiles are copied to the device and take the place of Apple&rsquo;s map; outside their coverage the map stays blank, and a dashed line marks the edge. Your sector reads with no connection at all.</p>
   </div>
   <div>
     <h3>Geodetic datums</h3>
@@ -204,7 +204,8 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
   grids, your missions, your zones and the airspace files you have loaded. None of it needs a link.
   <strong>The one thing that does is Apple&rsquo;s satellite imagery</strong>, which will not load
   over a sector you have never opened. Import your own map in MBTiles format and that goes too: the
-  tiles live on the device, and the sector reads with nothing at all.</p>
+  tiles live on the device, and the sector reads with nothing at all. Without an offline map,
+  Apple&rsquo;s map receives the area on screen in order to supply its tiles, as any Apple map does.</p>
 </div>
 
 <h2>Why you can trust the coordinates</h2>
@@ -234,8 +235,9 @@ footer { border-top: 1px solid #3A403A; margin-top: 60px; padding-top: 20px;
 <div class="confid">
   <p><strong>PlotZone does not collect, store or transmit any personal data.</strong>
   Your missions, the airspace files you load and the tiles of your offline maps are saved on your
-  device alone. Your position is followed only while you ask for it, to place you on the map: it is
-  never transmitted or shared. No account, no tracker, no analytics, no advertising.</p>
+  device alone. Your position is followed only while you ask for it, to place you on the map:
+  PlotZone never transmits or shares it. Without an offline map, Apple&rsquo;s map receives the area on
+  screen, as any Apple map does. No account, no tracker, no analytics, no advertising.</p>
 </div>
 
 <h2>Languages and accessibility</h2>
@@ -367,7 +369,7 @@ t&eacute;l&eacute;phone.</p>
   </div>
   <div>
     <h3>Cartes hors ligne</h3>
-    <p>Importez votre propre carte au format MBTiles&nbsp;: ses tuiles sont copi&eacute;es sur l&rsquo;appareil et dessin&eacute;es par-dessus celle d&rsquo;Apple, qui reste visible autour. Votre secteur se lit sans aucune connexion.</p>
+    <p>Importez votre propre carte au format MBTiles&nbsp;: ses tuiles sont copi&eacute;es sur l&rsquo;appareil et remplacent la carte d&rsquo;Apple&nbsp;; hors de leur emprise la carte reste vide, et un filet pointill&eacute; en marque le bord. Votre secteur se lit sans aucune connexion.</p>
   </div>
   <div>
     <h3>Syst&egrave;mes g&eacute;od&eacute;siques</h3>
@@ -396,7 +398,8 @@ t&eacute;l&eacute;phone.</p>
   <strong>La seule chose qui en demande est l&rsquo;imagerie satellite d&rsquo;Apple</strong>, qui ne
   s&rsquo;affichera pas sur un secteur que vous n&rsquo;avez jamais ouvert. Importez votre propre
   carte au format MBTiles et cette d&eacute;pendance dispara&icirc;t aussi&nbsp;: les tuiles sont sur
-  l&rsquo;appareil, et le secteur se lit sans rien.</p>
+  l&rsquo;appareil, et le secteur se lit sans rien. Sans carte hors ligne, la carte d&rsquo;Apple
+  re&ccedil;oit la zone affich&eacute;e pour en fournir les tuiles, comme toute carte d&rsquo;Apple.</p>
 </div>
 
 <h2>Pourquoi vous pouvez vous fier aux coordonn&eacute;es</h2>
@@ -433,8 +436,9 @@ t&eacute;l&eacute;phone.</p>
   <p><strong>PlotZone ne collecte, ne stocke et ne transmet aucune donn&eacute;e personnelle.</strong>
   Vos missions, les fichiers d&rsquo;espace a&eacute;rien que vous chargez et les tuiles de vos cartes hors
   ligne sont enregistr&eacute;s uniquement sur votre appareil. Votre position n&rsquo;est suivie que tant
-  que vous le demandez, pour vous afficher sur la carte : elle n&rsquo;est jamais transmise ni partag&eacute;e.
-  Aucun compte, aucun traceur, aucun outil d&rsquo;analyse, aucune publicit&eacute;.</p>
+  que vous le demandez, pour vous afficher sur la carte : PlotZone ne la transmet ni ne la partage
+  jamais. Sans carte hors ligne, la carte d&rsquo;Apple re&ccedil;oit la zone affich&eacute;e, comme toute carte
+  d&rsquo;Apple. Aucun compte, aucun traceur, aucun outil d&rsquo;analyse, aucune publicit&eacute;.</p>
 </div>
 
 <h2>Langues et accessibilit&eacute;</h2>
